@@ -1,3 +1,3 @@
 Welcome to the AvailableSurfaces wiki!
 
-* [Schema](/schema)
+* [Schema](https://github.com/nicholepatrisse/AvailableSurfaces/wiki/Schema)
