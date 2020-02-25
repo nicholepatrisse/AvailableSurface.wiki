@@ -1,5 +1,5 @@
 # Database Schema
-### Restaurants 
+## [Restaurants](#Restaurants) 
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
