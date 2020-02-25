@@ -1,5 +1,5 @@
 # Database Schema
-## `restaurants
+`restaurants
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
