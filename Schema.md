@@ -39,11 +39,12 @@
 | session_token   | string    | not null, indexed         |
 
 ## `ratings`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| overall     | integer   | not null              |
-| food        | integer   | not null              |
-| ambiance    | integer   | not null              |
-| review      | text      |                       |
-| author_id   | integer   | not null              |
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| overall       | integer   | not null              |
+| food          | integer   | not null              |
+| ambiance      | integer   | not null              |
+| review        | text      |                       |
+| author_id     | integer   | not null              |
+| restaurant_id | integer   | not null
