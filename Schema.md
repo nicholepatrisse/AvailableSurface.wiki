@@ -7,40 +7,38 @@
 | street_address | string    | not null, indexed         |
 | city           | string    | not null, indexed         |
 | state          | string    | not null, indexed         |
-| zip_code       | integer   | not null, indexed         |
+| zip_code       | string    | not null, indexed         |
 | price_range    | string    | not null                  |
 | type           | string    | not null                  |
 | open_at        | datetime  | not null                  |
 | closes_at      | datetime  | not null                  |
+| capacity       | integer   | not null                  |
+| owner_id       | integer   | not null                  |
+| description    | text      |                           |
 
-## `seatings
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| capacity    | integer   | not null, indexed     |
-
-## `reservations
+## `reservations`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | time        | datetime  | not null              |
-| seating_id  | integer   | not null              |
 | user_id     | integer   | not null              |
 | party_size  | integer   | not null              |
 | occasion    | string    |                       |
 | requests    | string    |                       |
 
-## `users
-| column name  | data type | details                   |
-|--------------|-----------|---------------------------|
-| id           | integer   | not null, primary key     |
-| email        | string    | not null, unique          |
-| first_name   | string    | not null                  |
-| last_name    | string    | not null                  |
-| phone_number | string    | not null, unique          |
-| display_name | string    |                           |
+## `users`
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| email           | string    | not null, unique          |
+| first_name      | string    | not null                  |
+| last_name       | string    | not null                  |
+| phone_number    | string    | not null, unique          |
+| display_name    | string    |                           |
+| password_digest | string    | not null                  |
+| session_token   | string    | not null, indexed         |
 
-## `ratings
+## `ratings`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -48,3 +46,4 @@
 | food        | integer   | not null              |
 | ambiance    | integer   | not null              |
 | review      | text      |                       |
+| author_id   | integer   | not null              |
