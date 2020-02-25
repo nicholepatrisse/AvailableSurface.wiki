@@ -1,4 +1,5 @@
-Restaurants 
+# Database Schema
+## Restaurants 
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
@@ -8,20 +9,20 @@ Restaurants
 | state          | string    | not null, indexed         |
 | zip_code       | integer   | not null, indexed         |
 
-Tables
+## Tables
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | capacity    | integer   | not null, indexed     |
 
-Times
+## Times
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | start_time  | integer   | not null, indexed     |
 | table_id    | integer   | not null              |
 
-Reservations
+## Reservations
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -29,7 +30,7 @@ Reservations
 | table_id    | integer   | not null              |
 | user_id     | integer   | not null              |
 
-Users
+## Users
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
