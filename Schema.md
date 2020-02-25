@@ -1,5 +1,5 @@
 # Database Schema
-## **restaurants**
+## `restaurants
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
@@ -8,31 +8,43 @@
 | city           | string    | not null, indexed         |
 | state          | string    | not null, indexed         |
 | zip_code       | integer   | not null, indexed         |
+| price_range    | string    | not null                  |
+| type           | string    | not null                  |
+| open_at        | datetime  | not null                  |
+| closes_at      | datetime  | not null                  |
 
-## **tables**
+## `seatings
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | capacity    | integer   | not null, indexed     |
 
-## **times**
+## `reservations
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| start_time  | integer   | not null, indexed     |
-| table_id    | integer   | not null              |
-
-## **reservations**
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| time_id     | integer   | not null              |
-| table_id    | integer   | not null              |
+| time        | datetime  | not null              |
+| seating_id  | integer   | not null              |
 | user_id     | integer   | not null              |
+| party_size  | integer   | not null              |
+| occasion    | string    |                       |
+| requests    | string    |                       |
 
-## **users**
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| username    | string    | not null, indexed, unique |
-| email       | string    | not null, unique          |
+## `users
+| column name  | data type | details                   |
+|--------------|-----------|---------------------------|
+| id           | integer   | not null, primary key     |
+| email        | string    | not null, unique          |
+| first_name   | string    | not null                  |
+| last_name    | string    | not null                  |
+| phone_number | string    | not null, unique          |
+| display_name | string    |                           |
+
+## `ratings
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| overall     | integer   | not null              |
+| food        | integer   | not null              |
+| ambiance    | integer   | not null              |
+| review      | text      |                       |
