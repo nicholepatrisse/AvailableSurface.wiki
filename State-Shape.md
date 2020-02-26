@@ -1,3 +1,22 @@
 ```javascript...
-some js stuff
+{
+  entities: {
+    restaurants: {
+    }
+    reservations: {
+    }
+    users: {
+    }
+    ratings: {
+    }
+  }
+  ui {
+  }
+  errors {
+  }
+  session {
+  }
+}
+
+
 ```
