@@ -7,14 +7,14 @@
 | street_address | string    | not null, indexed         |
 | city           | string    | not null, indexed         |
 | state          | string    | not null, indexed         |
-| zip_code       | string    | not null, indexed         |
-| price_range    | string    | not null                  |
-| type           | string    | not null                  |
+| price          | integer   | not null                  |
 | open_at        | datetime  | not null                  |
 | closes_at      | datetime  | not null                  |
 | capacity       | integer   | not null                  |
 | owner_id       | integer   | not null                  |
 | description    | text      |                           |
+| lat            | integer   | not null                  |
+| lng            | integer   | not null                  |
 
 ## `reservations`
 | column name | data type | details               |
