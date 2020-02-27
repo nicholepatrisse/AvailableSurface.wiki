@@ -1,4 +1,4 @@
-## 1. Hosting on Heroku
+### 1. Hosting on Heroku
 
 ## 2. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out
@@ -24,6 +24,5 @@
 * Favorites are shown on the user's show page
 * Restaurant show page displays a count of favorites
 
-Bonus: Discover/explore
-
-Bonus: points for bookings and usage of site
+### Bonus: Discover/explore
+### Bonus: points for bookings and usage of site
