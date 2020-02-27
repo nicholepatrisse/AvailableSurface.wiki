@@ -49,10 +49,10 @@
       }
     }
   },
-  ui {
+  ui: {
+    modal: false
   },
-  errors {
-  },
+  errors: [],
   session {
     current_user: {
       id: 1
