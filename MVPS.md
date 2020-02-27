@@ -10,16 +10,16 @@
 * Restaurant has a show page
 * Adequate seeds and styling
 
-## 4. Reservations
+## 4. Reservations (2 days)
 * Users can create, view, and edit their reservation
 * Reservation appears in user's show page
 
-## 5. Ratings/reviews
+## 5. Ratings/reviews (2 days)
 * User can create, view, and edit a rating/review
 * A user's reviews are shown on their show page
 * A restaurant's reviews are shown on it's show page
 
-## 6. Favorites
+## 6. Favorites (1 day)
 * Users can create and destroy favorites
 * Favorites are shown on the user's show page
 * Restaurant show page displays a count of favorites
