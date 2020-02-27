@@ -53,7 +53,7 @@
     modal: false
   },
   errors: [],
-  session {
+  session: {
     current_user: {
       id: 1
     }
