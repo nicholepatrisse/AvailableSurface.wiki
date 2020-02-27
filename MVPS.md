@@ -25,4 +25,5 @@
 * Restaurant show page displays a count of favorites
 
 Bonus: Discover/explore
+
 Bonus: points for bookings and usage of site
