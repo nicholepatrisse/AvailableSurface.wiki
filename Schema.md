@@ -13,8 +13,8 @@
 | capacity       | integer   | not null                  |
 | owner_id       | integer   | not null                  |
 | description    | text      |                           |
-| lat            | integer   | not null                  |
-| lng            | integer   | not null                  |
+| lat            | float     | not null                  |
+| lng            | float     | not null                  |
 
 ## `reservations`
 | column name | data type | details               |
