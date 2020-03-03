@@ -15,6 +15,7 @@
 | description    | text      |                           |
 | lat            | float     | not null                  |
 | lng            | float     | not null                  |
+| days_open      | string    | not null                  |
 
 ## `reservations`
 | column name   | data type | details               |
@@ -25,7 +26,7 @@
 | party_size    | integer   | not null              |
 | occasion      | string    |                       |
 | requests      | string    |                       |
-| restaraunt_id | string    | not nul               |
+| restaurant_id | string    | not null              |
 
 ## `users`
 | column name     | data type | details                   |
@@ -51,3 +52,8 @@
 | restaurant_id | integer   | not null              |
 
 ## `favorites`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user_id       | integer   | not null              |
+| restaurant_id | integer   | not null              |
