@@ -4,8 +4,7 @@
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 
-## 3. Create and search restaurants (2 days)
-* Users can create, view, and edit their restaurant
+## 3. Search restaurants (2 days)
 * Users can search for a restaurant by city or type
 * Restaurant has a show page
 * Adequate seeds and styling
