@@ -52,7 +52,8 @@
     }
   },
   ui: {
-    modal: false
+    filters: {},
+    modal: null
   },
   errors: {
     session: [],
