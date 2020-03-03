@@ -11,7 +11,7 @@ Routes to render components:
   - Splash
 - `/profile`
   - UserProfile
-- `/restaurants/new`
-  - RestaurantForm (NewRestaurantContainer)
-- `/restaurants/:id/edit`
-  - RestaurantForm (EditRestaurantContainer)
+- `/restaurants`
+  - RestaurantIndex
+- `/restaurants/:id`
+  - RestaurantShow
