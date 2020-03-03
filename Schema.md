@@ -17,14 +17,15 @@
 | lng            | float     | not null                  |
 
 ## `reservations`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| time        | datetime  | not null              |
-| user_id     | integer   | not null              |
-| party_size  | integer   | not null              |
-| occasion    | string    |                       |
-| requests    | string    |                       |
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| time          | datetime  | not null              |
+| user_id       | integer   | not null              |
+| party_size    | integer   | not null              |
+| occasion      | string    |                       |
+| requests      | string    |                       |
+| restaraunt_id | string    | not nul               |
 
 ## `users`
 | column name     | data type | details                   |
@@ -47,4 +48,6 @@
 | ambiance      | integer   | not null              |
 | review        | text      |                       |
 | author_id     | integer   | not null              |
-| restaurant_id | integer   | not null
+| restaurant_id | integer   | not null              |
+
+## `ratings`
