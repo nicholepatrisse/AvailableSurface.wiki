@@ -28,6 +28,9 @@
 | requests      | string    |                       |
 | restaurant_id | string    | not null              |
 
+* `user_id` is a foreign key that points to the user who made the reservation
+* `restaurant_id` is a foreign key that points to the restaurant
+
 ## `users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -51,9 +54,15 @@
 | author_id     | integer   | not null              |
 | restaurant_id | integer   | not null              |
 
+* `author_id` is a foreign key that refers to the user that left the review
+* `restaurant_id` is a foreign key that points to the restaurant
+
 ## `favorites`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | user_id       | integer   | not null              |
 | restaurant_id | integer   | not null              |
+
+* `user_id` is a foreign key that refers to the user who owns the favorite
+* `restaurant_id` is a foreign key that points to the restaurant favorited
