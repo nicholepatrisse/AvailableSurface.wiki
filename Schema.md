@@ -50,4 +50,4 @@
 | author_id     | integer   | not null              |
 | restaurant_id | integer   | not null              |
 
-## `ratings`
+## `favorites`
