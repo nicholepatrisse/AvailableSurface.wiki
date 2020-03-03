@@ -14,7 +14,8 @@
         capacity: 100,
         description: "",
         open_at: ,
-        closes_at: 
+        closes_at: ,
+        days_open:
       }
     },
     reservations: {
@@ -25,6 +26,7 @@
         party_size: 2,
         occasion: , 
         requests: ,
+        restaurant_id: 1,
       }
     },
     users: {
@@ -52,10 +54,11 @@
   ui: {
     modal: false
   },
-  errors: [],
+  errors: {
+    session: [],
+  },
   session: {
-    current_user: {
-      id: 1
+    userId: 1,
     }
   }
 }
