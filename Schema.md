@@ -10,11 +10,9 @@
 | price          | integer   | not null                  |
 | open_at        | datetime  | not null                  |
 | closes_at      | datetime  | not null                  |
-| capacity       | integer   | not null                  |
 | description    | text      |                           |
 | lat            | float     | not null                  |
 | lng            | float     | not null                  |
-| days_open      | string    | not null                  |
 | type           | string    | not null                  |
 
 ## `reservations`
