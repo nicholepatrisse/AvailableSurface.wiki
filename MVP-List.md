@@ -3,6 +3,7 @@
 ## 2. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
+* Forms display session errors
 
 ## 3. Search restaurants (2 days)
 * Users can search for a restaurant by city or type
